@@ -1,0 +1,32 @@
+# Editor
+.vscode/
+.idea/
+
+# Build
+build/
+*~
+#*
+*.hex
+*.elf
+*.bin
+*.map
+*.dts
+*.dtb
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+
+# West / Zephyr / NCS
+.west/
+zephyr/
+modules/
+nrf/
+nrfxlib/
+test/
+bootloader/
+tools/
+mbedtls/

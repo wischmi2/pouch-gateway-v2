@@ -1,0 +1,35 @@
+manifest:
+  group-filter: [+babblesim]
+
+  projects:
+    - name: golioth
+      path: modules/lib/golioth-firmware-sdk
+      revision: v0.20.0
+      url: https://github.com/golioth/golioth-firmware-sdk.git
+      import:
+        file: west-zephyr.yml
+        name-allowlist:
+          - cmsis
+          - hal_nordic
+          - hal_nxp
+          - littlefs
+          - mbedtls
+          - mcuboot
+          - nrf_hw_models
+          - picolibc
+          - segger
+          - zcbor
+          - zephyr
+        path-allowlist:
+          - "tools/bsim"
+          - "tools/bsim/*"
+          - "tools/bsim/*/*"
+
+    - name: pouch
+      path: pouch
+      revision: 64ee488954b9f81d9758ce6543091ef4faeec775
+      url: https://github.com/golioth/pouch
+
+  self:
+    path: bluetooth-gateway
+    west-commands: scripts/west-commands.yml
